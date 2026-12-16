@@ -1,0 +1,14 @@
+node_modules/
+dist/
+target/
+.idea/
+.vscode/
+.env*
+*.log
+
+
+*.p12
+*.jks
+*.pem
+*.key
+
